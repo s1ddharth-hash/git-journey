@@ -1,2 +1,6 @@
 four
+<<<<<<< HEAD
 4
+=======
+four
+>>>>>>> staging
